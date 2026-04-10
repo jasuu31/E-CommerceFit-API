@@ -1,4 +1,4 @@
-# CommerceHub API Documentation
+# E-CommerceFit API Documentation
 
 ## Authentication Endpoints
 
